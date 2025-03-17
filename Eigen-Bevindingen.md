@@ -1,0 +1,1 @@
+Ik heb in Figma een nieuwe contrastchecker toegevoegd genaamd stark, hiermee kan je gemakkelijk checken van contrast en via suggesties kan je dan makkelijk een vervangende contrast kiezen voor als het contrast niet goed genoeg is.
